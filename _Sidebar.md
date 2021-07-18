@@ -5,3 +5,7 @@
 
 ## Features
 - [Crops/Sapling list](https://github.com/YorickBM/TwerkingCrops/wiki/Crops-List)
+- Randomizer
+- Growth Timer
+- Actionbar
+- Language configuration
