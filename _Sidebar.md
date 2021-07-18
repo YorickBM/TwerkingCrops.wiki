@@ -4,7 +4,8 @@
 - [Permissions](https://github.com/YorickBM/TwerkingCrops/wiki/Permissions)
 
 ## Features
-- [Crops/Sapling list](https://github.com/YorickBM/TwerkingCrops/wiki/Crops-List)
+- [Crops list](https://github.com/YorickBM/TwerkingCrops/wiki/Crops-List#cropsseeds)
+- [Sapling list]()
 - Randomizer
 - Growth Timer
 - Actionbar
