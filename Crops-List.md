@@ -3,7 +3,6 @@ Minecraft has changed their names for crops throughout the versions. This makes 
 ## Crops/Seeds
 Crop Name | Aliases | Actions | 
 -----|--------|-------------|
-Grass|GRASS,LONG_GRASS| - |
 Wheat_Seeds|WHEAT, CROPS| Twerk, Timer |
 Potato|POTATO, POTATOES| Twerk, Timer|
 Carrot| CARROT, CARROTS| Twerk, Timer|
@@ -12,8 +11,6 @@ Pumpkin_Stem|PUMPKIN_STEM, PUMPKIN_SEEDS| - |
 Melon_Stem|MELON_STEM, MELON_SEEDS| - |
 Sugar_Cane|SUGAR_CANE, SUGAR_CANE_BLOCK| - |
 Cactus|CACTUS| - |
-Sea_Grass|SEAGRASS| - |
-Sea_Pickle|SEA_PICKLE| - |
 Sapling|OAK_SAPLING, SPRUCE_SAPLING, JUNGLE_SAPLING, ACACIA_SAPLING, BIRCH_SAPLING, DARK_OAK_SAPLING, RED_MUSHROOM, BROWN_MUSHROOM, WARPED_FUNGUS, CRIMSON_FUNGUS| - |
 
 ## Saplings
@@ -27,8 +24,6 @@ Acacia_Sapling|ACACIA_SAPLING,SAPLING:4| - |
 Dark_Oak_Sapling|DARK_OAK_SAPLING,SAPLING:5| - |
 Red_Mushroom|RED_MUSHROOM| - |
 Brown_Mushroom|BROWN_MUSHROOM| - |
-Warped_Fungus|WARPED_FUNGUS| - |
-Crimson_Fungus|CRIMSON_FUNGUS| - |
 
 ## Blocks
 Block Name | Aliases | Actions | 
@@ -40,6 +35,9 @@ Soil|SOIL,FARMLAND| - |
 ## To Be Implemented
 Crop/Sapling Name | Aliases | Actions | 
 -----|--------|-------------|
+Grass|GRASS,LONG_GRASS| - |
+Sea_Grass|SEAGRASS| - |
+Sea_Pickle|SEA_PICKLE| - |
 Bamboo | ??? | - |
 Fern | ??? | - |
 Cocoa_Beans | ??? | - |
@@ -53,3 +51,5 @@ Drip_Leaves | ??? | - |
 Rooted_Dirt | ??? | - |
 Moss | ??? | - |
 Grass_Block | ??? | - |
+Warped_Fungus|WARPED_FUNGUS| - |
+Crimson_Fungus|CRIMSON_FUNGUS| - |
