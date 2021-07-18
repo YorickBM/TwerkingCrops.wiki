@@ -8,7 +8,7 @@ Crop Name | Aliases | Actions |
 Wheat_Seeds|WHEAT, CROPS| Crouching, Timer |
 Potato|POTATO, POTATOES| Crouching, Timer|
 Carrot| CARROT, CARROTS| Crouching, Timer|
-Beetroot_Seeds|BEETROOT, BEETROOT_BLOCK| Crouching |
+Beetroot_Seeds|BEETROOT, BEETROOT_BLOCK| Crouching, Timer |
 Pumpkin_Stem|PUMPKIN_STEM, PUMPKIN_SEEDS| Crouching |
 Melon_Stem|MELON_STEM, MELON_SEEDS| Crouching |
 Sugar_Cane|SUGAR_CANE, SUGAR_CANE_BLOCK| Crouching |
