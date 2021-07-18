@@ -6,33 +6,33 @@ Minecraft has changed their names for crops throughout the versions. This create
 ## Crops/Seeds
 Crop Name | Aliases | Actions | 
 -----|--------|-------------|
-Wheat_Seeds|WHEAT, CROPS| Twerk, Timer |
-Potato|POTATO, POTATOES| Twerk, Timer|
-Carrot| CARROT, CARROTS| Twerk, Timer|
-Beetroot_Seeds|BEETROOT, BEETROOT_BLOCK| - |
-Pumpkin_Stem|PUMPKIN_STEM, PUMPKIN_SEEDS| - |
-Melon_Stem|MELON_STEM, MELON_SEEDS| - |
-Sugar_Cane|SUGAR_CANE, SUGAR_CANE_BLOCK| - |
-Cactus|CACTUS| - |
-Sapling|OAK_SAPLING, SPRUCE_SAPLING, JUNGLE_SAPLING, ACACIA_SAPLING, BIRCH_SAPLING, DARK_OAK_SAPLING, RED_MUSHROOM, BROWN_MUSHROOM, WARPED_FUNGUS, CRIMSON_FUNGUS| - |
+Wheat_Seeds|WHEAT, CROPS| Crouching, Timer |
+Potato|POTATO, POTATOES| Crouching, Timer|
+Carrot| CARROT, CARROTS| Crouching, Timer|
+Beetroot_Seeds|BEETROOT, BEETROOT_BLOCK| Crouching |
+Pumpkin_Stem|PUMPKIN_STEM, PUMPKIN_SEEDS| Crouching |
+Melon_Stem|MELON_STEM, MELON_SEEDS| Crouching |
+Sugar_Cane|SUGAR_CANE, SUGAR_CANE_BLOCK| Crouching |
+Cactus|CACTUS| Crouching |
+Sapling|OAK_SAPLING, SPRUCE_SAPLING, JUNGLE_SAPLING, ACACIA_SAPLING, BIRCH_SAPLING, DARK_OAK_SAPLING, RED_MUSHROOM, BROWN_MUSHROOM, WARPED_FUNGUS, CRIMSON_FUNGUS| Crouching |
 
 ## Saplings
 Sapling Name | Aliases | Actions | 
 -----|--------|-------------|
-Oak_Sapling|OAK_SAPLING,SAPLING:0| - |
-Spruce_Sapling|SPRUCE_SAPLING,SAPLING:1| - |
-Birch_Sapling|BIRCH_SAPLING,SAPLING:2| - |
-Jungle_Sapling|JUNGLE_SAPLING,SAPLING:3| - |
-Acacia_Sapling|ACACIA_SAPLING,SAPLING:4| - |
-Dark_Oak_Sapling|DARK_OAK_SAPLING,SAPLING:5| - |
-Red_Mushroom|RED_MUSHROOM| - |
-Brown_Mushroom|BROWN_MUSHROOM| - |
+Oak_Sapling|OAK_SAPLING, SAPLING:0| Crouching |
+Spruce_Sapling|SPRUCE_SAPLING, SAPLING:1| Crouching |
+Birch_Sapling|BIRCH_SAPLING, SAPLING:2| Crouching |
+Jungle_Sapling|JUNGLE_SAPLING, SAPLING:3| Crouching |
+Acacia_Sapling|ACACIA_SAPLING, SAPLING:4| Crouching |
+Dark_Oak_Sapling|DARK_OAK_SAPLING, SAPLING:5| Crouching |
+Red_Mushroom|RED_MUSHROOM| Crouching |
+Brown_Mushroom|BROWN_MUSHROOM| Crouching |
 
 ## Blocks
 Block Name | Aliases | Actions | 
 -----|--------|-------------|
-Pumpkin|PUMPKIN|- |
-Melon|MELON_BLOCK| - |
+Pumpkin|PUMPKIN| Code |
+Melon|MELON_BLOCK| Code |
 Soil|SOIL,FARMLAND| - |
 
 ## To Be Implemented
