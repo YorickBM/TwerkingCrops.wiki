@@ -10,16 +10,13 @@ Carrot| CARROT, CARROTS| Twerk, Timer|
 Beetroot_Seeds|BEETROOT, BEETROOT_BLOCK| - |
 Pumpkin_Stem|PUMPKIN_STEM, PUMPKIN_SEEDS| - |
 Melon_Stem|MELON_STEM, MELON_SEEDS| - |
-Pumpkin|PUMPKIN|- |
-Melon|MELON_BLOCK| - |
 Sugar_Cane|SUGAR_CANE, SUGAR_CANE_BLOCK| - |
 Cactus|CACTUS| - |
-Soil|SOIL,FARMLAND| - |
 Sea_Grass|SEAGRASS| - |
 Sea_Pickle|SEA_PICKLE| - |
 Sapling|OAK_SAPLING, SPRUCE_SAPLING, JUNGLE_SAPLING, ACACIA_SAPLING, BIRCH_SAPLING, DARK_OAK_SAPLING, RED_MUSHROOM, BROWN_MUSHROOM, WARPED_FUNGUS, CRIMSON_FUNGUS| - |
 
-## Sapling/Trees
+## Saplings
 Sapling Name | Aliases | Actions | 
 -----|--------|-------------|
 Oak_Sapling|OAK_SAPLING,SAPLING:0| - |
@@ -32,6 +29,13 @@ Red_Mushroom|RED_MUSHROOM| - |
 Brown_Mushroom|BROWN_MUSHROOM| - |
 Warped_Fungus|WARPED_FUNGUS| - |
 Crimson_Fungus|CRIMSON_FUNGUS| - |
+
+## Blocks
+Block Name | Aliases | Actions | 
+-----|--------|-------------|
+Pumpkin|PUMPKIN|- |
+Melon|MELON_BLOCK| - |
+Soil|SOIL,FARMLAND| - |
 
 ## To Be Implemented
 Crop/Sapling Name | Aliases | Actions | 
