@@ -21,5 +21,5 @@ Variable | Used By | Description
 %Reason%|Set Command|Gets the reason why the set command has failed in the execution.
 %action%|Blacklist Command|Gets the action that has been entered into the command.
 %item%|Blacklist Command|Gets the item that has been entered into the command.
-%blacklist%|lacklist Command|Gets the blacklist that is being affected by the execution.
+%blacklist%|Blacklist Command|Gets the blacklist that is being affected by the execution.
 %ShiftingRate%|Twerking Per Second|Gets the rate the user is crouching on.
