@@ -8,4 +8,4 @@
 - Randomizer
 - Growth Timer
 - Actionbar
-- Language configuration
+- [Language configuration](https://github.com/YorickBM/TwerkingCrops/wiki/_new#language-files)
