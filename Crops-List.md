@@ -1,7 +1,6 @@
 Minecraft has changed their names for crops throughout the versions. This created a challenge because we wanted to support as many versions as possible. Because of this we have created our own Materials class & convert them to the minecraft version you are running. Below you can find all the crops supported by the plugin. The value in the column 'Crop Name' is the name of a crop we have specified in the plugin. The Aliases are the names minecraft has given this crop over time. If you notice any missing aliases please contact us to implement them!
 
 **Note:** Aliases DO NOT work when blacklisting crops!\
-**Note:** Saplings can not be blacklisted individually, it's all or nothing!
 
 ## Crops/Seeds
 Crop Name | Aliases | Actions | 
