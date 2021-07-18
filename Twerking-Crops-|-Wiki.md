@@ -1,4 +1,3 @@
-## Twerking Crops | Wiki
 Some information about the plugin
 
 
