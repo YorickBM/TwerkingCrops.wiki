@@ -32,7 +32,7 @@ Block Name | Aliases | Actions |
 -----|--------|-------------|
 Pumpkin|PUMPKIN| Code |
 Melon|MELON_BLOCK| Code |
-Soil|SOIL,FARMLAND| - |
+Soil|SOIL, FARMLAND| - |
 
 ## To Be Implemented
 Crop/Sapling Name | Aliases | Actions | 
