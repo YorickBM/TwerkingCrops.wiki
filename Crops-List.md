@@ -9,11 +9,17 @@ Wheat_Seeds|WHEAT, CROPS| Crouching, Timer |
 Potato|POTATO, POTATOES| Crouching, Timer|
 Carrot| CARROT, CARROTS| Crouching, Timer|
 Beetroot_Seeds|BEETROOT, BEETROOT_BLOCK| Crouching, Timer |
+Grass|GRASS, LONG_GRASS| Crouching  |
+Fern | FERN | Crouching  |
 Pumpkin_Stem|PUMPKIN_STEM, PUMPKIN_SEEDS| Crouching |
 Melon_Stem|MELON_STEM, MELON_SEEDS| Crouching |
 Sugar_Cane|SUGAR_CANE, SUGAR_CANE_BLOCK| Crouching |
 Cactus|CACTUS| Crouching |
 Sapling|OAK_SAPLING, SPRUCE_SAPLING, JUNGLE_SAPLING, ACACIA_SAPLING, BIRCH_SAPLING, DARK_OAK_SAPLING, RED_MUSHROOM, BROWN_MUSHROOM, WARPED_FUNGUS, CRIMSON_FUNGUS| Crouching |
+Bamboo | BAMBOO | Crouching  |
+Sea_Grass|SEAGRASS| Crouching  |
+Sea_Pickle|SEA_PICKLE| Crouching  |
+Kelp | KELP_PLANT, KELP | Crouching  |
 
 ## Saplings
 Sapling Name | Aliases | Actions | 
@@ -37,14 +43,8 @@ Soil|SOIL, FARMLAND| - |
 ## To Be Implemented
 Crop/Sapling Name | Aliases | Actions | 
 -----|--------|-------------|
-Grass|GRASS,LONG_GRASS| - |
-Sea_Grass|SEAGRASS| - |
-Sea_Pickle|SEA_PICKLE| - |
-Bamboo | ??? | - |
-Fern | ??? | - |
 Cocoa_Beans | ??? | - |
 Sweet_Berry_Bush | ??? | - |
-Kelp | ??? | - |
 Weeping_Vines | ??? | - |
 Twisting_Vines | ??? | - |
 Azalea_Bush | ??? | - |
