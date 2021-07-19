@@ -12,9 +12,9 @@ Beetroot_Seeds|BEETROOT, BEETROOT_BLOCK| Crouching, Timer
 Pumpkin_Stem|PUMPKIN_STEM, PUMPKIN_SEEDS| Crouching 
 Melon_Stem|MELON_STEM, MELON_SEEDS| Crouching 
 Sapling|OAK_SAPLING, SPRUCE_SAPLING, JUNGLE_SAPLING, ACACIA_SAPLING, BIRCH_SAPLING, DARK_OAK_SAPLING, RED_MUSHROOM, BROWN_MUSHROOM, WARPED_FUNGUS, CRIMSON_FUNGUS| Crouching 
-Bamboo | BAMBOO | Crouching   
 Sea_Pickle|SEA_PICKLE| Crouching  
 Kelp | KELP_PLANT, KELP | Crouching  
+Cocoa_Beans | COCOA, COCOA_BEANS | Crouching   
 
 ## Saplings
 Sapling Name | Aliases | Actions  
@@ -40,8 +40,7 @@ Soil|SOIL, FARMLAND| -
 ## To Be Implemented
 Crop/Sapling Name | Aliases | Actions  
 -----|--------|-------------
-Cocoa_Beans | ??? | - 
-Sweet_Berry_Bush | ??? | - 
+Sweet_Berry_Bush | BEE_GROWABLES, SWEERT_BERRY_BUSH | - 
 Weeping_Vines | ??? | - 
 Twisting_Vines | ??? | - 
 Azalea_Bush | ??? | - 
@@ -55,3 +54,4 @@ Crimson_Fungus|CRIMSON_FUNGUS| -
 Grass|GRASS, LONG_GRASS| -
 Fern | FERN | -
 Sea_Grass|SEAGRASS| -
+Bamboo | BAMBOO, BAMBOO_SAPLING, BAMBOO_PLANTABLE_ON (Age, Leaves) | - 
