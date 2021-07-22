@@ -41,6 +41,7 @@ Soil|SOIL, FARMLAND| -
 Crop/Sapling Name | Aliases | Actions  
 -----|--------|-------------
 Sweet_Berry_Bush | BEE_GROWABLES, SWEERT_BERRY_BUSH | - 
+Glow_Berries | ??? | -
 Weeping_Vines | ??? | - 
 Twisting_Vines | ??? | - 
 Azalea_Bush | ??? | - 
