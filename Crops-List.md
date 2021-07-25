@@ -31,6 +31,8 @@ Red_Mushroom|RED_MUSHROOM| Crouching
 Brown_Mushroom|BROWN_MUSHROOM| Crouching 
 Flowering_Azalea | FLOWERING_AZALEA | Crouching   
 Azalea | AZALEA | Crouching  
+Warped_Fungus|WARPED_FUNGUS| Crouching   
+Crimson_Fungus|CRIMSON_FUNGUS| Crouching   
 
 ## Blocks
 Block Name | Aliases | Actions  
@@ -50,8 +52,6 @@ Drip_Leaves | ??? | -
 Rooted_Dirt | ??? | - 
 Moss | ??? | - 
 Grass_Block | ??? | - 
-Warped_Fungus|WARPED_FUNGUS| - 
-Crimson_Fungus|CRIMSON_FUNGUS| - 
 Grass|GRASS, LONG_GRASS| -
 Fern | FERN | -
 Sea_Grass|SEAGRASS| -
