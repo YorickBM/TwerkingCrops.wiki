@@ -34,6 +34,8 @@ Azalea | AZALEA | Crouching
 Warped_Fungus|WARPED_FUNGUS| Crouching   
 Crimson_Fungus|CRIMSON_FUNGUS| Crouching   
 
+**Note:** The Crimson & Fungus trees ONLY work on 1.17 or higher, this is due to spigot/bukkit bugs!
+
 ## Blocks
 Block Name | Aliases | Actions  
 -----|--------|-------------
