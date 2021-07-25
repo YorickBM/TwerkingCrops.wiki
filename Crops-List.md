@@ -15,6 +15,8 @@ Sapling|OAK_SAPLING, SPRUCE_SAPLING, JUNGLE_SAPLING, ACACIA_SAPLING, BIRCH_SAPLI
 Sea_Pickle|SEA_PICKLE| Crouching  
 Kelp | KELP_PLANT, KELP | Crouching  
 Cocoa_Beans | COCOA, COCOA_BEANS | Crouching   
+Weeping_Vines | WEEPING_VINES, WEEPING_VINESPLANT | Crouching  
+Twisting_Vines | TWISTING_VINES, TWISTING_VINES_PLANT | Crouching  
 
 ## Saplings
 Sapling Name | Aliases | Actions  
@@ -27,6 +29,8 @@ Acacia_Sapling|ACACIA_SAPLING, SAPLING:4| Crouching
 Dark_Oak_Sapling|DARK_OAK_SAPLING, SAPLING:5| Crouching 
 Red_Mushroom|RED_MUSHROOM| Crouching 
 Brown_Mushroom|BROWN_MUSHROOM| Crouching 
+Flowering_Azalea | FLOWERING_AZALEA | Crouching   
+Azalea | AZALEA | Crouching  
 
 ## Blocks
 Block Name | Aliases | Actions  
@@ -40,12 +44,8 @@ Soil|SOIL, FARMLAND| -
 ## To Be Implemented
 Crop/Sapling Name | Aliases | Actions  
 -----|--------|-------------
-Sweet_Berry_Bush | BEE_GROWABLES, SWEERT_BERRY_BUSH | - 
-Glow_Berries | ??? | -
-Weeping_Vines | ??? | - 
-Twisting_Vines | ??? | - 
-Azalea_Bush | ??? | - 
-Cave_Vine | ??? | - 
+Sweet_Berry_Bush | SWEERT_BERRY_BUSH | - 
+Cave_Vine | CAVE_VINES, CAVE_VINES_PLANT | -
 Drip_Leaves | ??? | - 
 Rooted_Dirt | ??? | - 
 Moss | ??? | - 
