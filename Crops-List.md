@@ -5,16 +5,17 @@ Minecraft has changed their names for crops throughout the versions. This create
 ## Crops/Seeds
 Crop Name | Aliases | Actions  
 -----|--------|-------------
-Wheat_Seeds|WHEAT, CROPS| Crouching, Timer 
-Potato|POTATO, POTATOES| Crouching, Timer
-Carrot| CARROT, CARROTS| Crouching, Timer
-Beetroot_Seeds|BEETROOT, BEETROOT_BLOCK| Crouching, Timer 
-Pumpkin_Stem|PUMPKIN_STEM, PUMPKIN_SEEDS| Crouching 
-Melon_Stem|MELON_STEM, MELON_SEEDS| Crouching 
+Wheat_Seeds|WHEAT, CROPS| CROP
+Potato|POTATO, POTATOES| CROP
+Carrot| CARROT, CARROTS| CROP
+Beetroot_Seeds|BEETROOT, BEETROOT_BLOCK| CROP 
+Cocoa_Beans | COCOA, COCOA_BEANS | CROP 
+Pumpkin_Stem|PUMPKIN_STEM, PUMPKIN_SEEDS| STEM 
+Melon_Stem|MELON_STEM, MELON_SEEDS| STEM
+
 Sapling|OAK_SAPLING, SPRUCE_SAPLING, JUNGLE_SAPLING, ACACIA_SAPLING, BIRCH_SAPLING, DARK_OAK_SAPLING, RED_MUSHROOM, BROWN_MUSHROOM, WARPED_FUNGUS, CRIMSON_FUNGUS, FLOWERING_AZALEA, AZALEA| Crouching 
 Sea_Pickle|SEA_PICKLE| Crouching  
 Kelp | KELP_PLANT, KELP | Crouching  
-Cocoa_Beans | COCOA, COCOA_BEANS | Crouching   
 Weeping_Vines | WEEPING_VINES, WEEPING_VINESPLANT | Crouching  
 Twisting_Vines | TWISTING_VINES, TWISTING_VINES_PLANT | Crouching  
 
@@ -39,11 +40,13 @@ Crimson_Fungus|CRIMSON_FUNGUS| Crouching
 ## Blocks
 Block Name | Aliases | Actions  
 -----|--------|-------------
-Sugar_Cane|SUGAR_CANE, SUGAR_CANE_BLOCK| Crouching 
-Cactus|CACTUS| Crouching 
+Sugar_Cane|SUGAR_CANE, SUGAR_CANE_BLOCK| BLOCK
+Cactus|CACTUS| BLOCK
 Pumpkin|PUMPKIN| Code 
 Melon|MELON_BLOCK| Code 
 Soil|SOIL, FARMLAND| - 
+Water|WATER| -
+Air|AIR| -
 
 ## To Be Implemented
 Crop/Sapling Name | Aliases | Actions  
