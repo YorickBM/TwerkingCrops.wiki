@@ -1,63 +1,43 @@
 Minecraft has changed their names for crops throughout the versions. This created a challenge because we wanted to support as many versions as possible. Because of this we have created our own Materials class & convert them to the minecraft version you are running. Below you can find all the crops supported by the plugin. The value in the column 'Crop Name' is the name of a crop we have specified in the plugin. The Aliases are the names minecraft has given this crop over time. If you notice any missing aliases please contact us to implement them!
 
-**Note:** Aliases DO NOT work when blacklisting crops!
+## Crops supported & tested
+Name | Aliases | Actions | Bonemeal Type
+-----|--------|----------|------------
+Potato | POTATO, POTATOES | Crouching | Raw
+Carrot | CARROT, CARROTS | Crouching | Raw
+Wheat | WHEAT, CROPS | Crouching | Raw
+Beetroot | BEETROOT_BLOCK, BEETROOTS | Crouching | Raw
+Cocoa Beans | COCOA, COCOA_BEANS | Crouching | Raw
+Melon Stem | MELON_STEM, MELON_SEEDS | Crouching | Raw (Does not grow block)
+Pumpkin Stem | PUMPKIN_STEM, PUMPKIN_SEEDS | Crouching | Raw (Does not grow block)
+Sunflower | SUNFLOWER | Crouching | Drop
+Lilac | LILAC | Crouching | Drop
+Rose Bush | ROSE_BUSH | Crouching | Drop
+Peony | PEONY | Crouching | Drop
+Sugar Cane | SUGAER_CANE, SIGAR_CANE_BLOCK | Crouching | Block
+Cactus | CACTUS | Crouching | Block
+Oak Sapling | OAK_SAPLING | Crouching | Tree (TREE)
+Birch Sapling | BIRCH_SAPLING | Crouching | Tree (BIRCH)
+Acacia Sapling | ACACIA_SAPLING | Crouching | Tree (ACACIA)
+Spruce Sapling | SPRUCE_SAPLING | Crouching | Tree (REDWOOD, MEGA_REDWOOD)
+Jungle Sapling | JUNGLE_SAPLING | Crouching | Tree (SMALL_JUNGLE, JUNGLE)
+Dark Oak Sapling | DARK_OAK_SAPLING | Crouching | Tree (DARK_OAK)
+Warped Fungus | WARPED_FUNGUS | Crouching | Tree (WARPED_FUNGUS)
+Crimson Fungus | CRIMSON_FUNGUS | Crouching | Tree (CRIMSON_FUNGUS)
+Azalea | AZALEA,FLOWERING_AZALEA | Crouching | Tree (AZALEA)
+Red Mushroom | RED_MUSHROOM | Crouching | Tree (RED_MUSHROOM)
+Brown Mushroom | BROWN_MUSHROOM | Crouching | Tree (BROWN_MUSHROOM)
 
-## Crops/Seeds
-Crop Name | Aliases | Actions  
+## Not supported
+Name | Aliases | Actions  
 -----|--------|-------------
-Wheat_Seeds|WHEAT, CROPS| CROP
-Potato|POTATO, POTATOES| CROP
-Carrot| CARROT, CARROTS| CROP
-Beetroot_Seeds|BEETROOT, BEETROOT_BLOCK| CROP 
-Cocoa_Beans | COCOA, COCOA_BEANS | CROP 
-Pumpkin_Stem|PUMPKIN_STEM, PUMPKIN_SEEDS| STEM 
-Melon_Stem|MELON_STEM, MELON_SEEDS| STEM
-
-Sapling|OAK_SAPLING, SPRUCE_SAPLING, JUNGLE_SAPLING, ACACIA_SAPLING, BIRCH_SAPLING, DARK_OAK_SAPLING, RED_MUSHROOM, BROWN_MUSHROOM, WARPED_FUNGUS, CRIMSON_FUNGUS, FLOWERING_AZALEA, AZALEA| Crouching 
-Sea_Pickle|SEA_PICKLE| Crouching  
-Kelp | KELP_PLANT, KELP | Crouching  
-Weeping_Vines | WEEPING_VINES, WEEPING_VINESPLANT | Crouching  
-Twisting_Vines | TWISTING_VINES, TWISTING_VINES_PLANT | Crouching  
-
-## Saplings
-Sapling Name | Aliases | Actions  
------|--------|-------------
-Oak_Sapling|OAK_SAPLING, SAPLING:0| Crouching 
-Spruce_Sapling|SPRUCE_SAPLING, SAPLING:1| Crouching 
-Birch_Sapling|BIRCH_SAPLING, SAPLING:2| Crouching 
-Jungle_Sapling|JUNGLE_SAPLING, SAPLING:3| Crouching 
-Acacia_Sapling|ACACIA_SAPLING, SAPLING:4| Crouching 
-Dark_Oak_Sapling|DARK_OAK_SAPLING, SAPLING:5| Crouching 
-Red_Mushroom|RED_MUSHROOM| Crouching 
-Brown_Mushroom|BROWN_MUSHROOM| Crouching 
-Flowering_Azalea | FLOWERING_AZALEA | Crouching   
-Azalea | AZALEA | Crouching  
-Warped_Fungus|WARPED_FUNGUS| Crouching   
-Crimson_Fungus|CRIMSON_FUNGUS| Crouching   
-
-**Note:** The Crimson & Fungus trees ONLY work on 1.17 or higher, this is due to spigot/bukkit bugs!
-
-## Blocks
-Block Name | Aliases | Actions  
------|--------|-------------
-Sugar_Cane|SUGAR_CANE, SUGAR_CANE_BLOCK| BLOCK
-Cactus|CACTUS| BLOCK
-Pumpkin|PUMPKIN| Code 
-Melon|MELON_BLOCK| Code 
-Soil|SOIL, FARMLAND| - 
-Water|WATER| -
-Air|AIR| -
-
-## To Be Implemented
-Crop/Sapling Name | Aliases | Actions  
------|--------|-------------
-Sweet_Berry_Bush | SWEERT_BERRY_BUSH | - 
-Cave_Vine | CAVE_VINES, CAVE_VINES_PLANT | -
-Drip_Leaves | ??? | - 
-Rooted_Dirt | ??? | - 
-Moss | ??? | - 
-Grass_Block | ??? | - 
-Grass|GRASS, LONG_GRASS| -
-Fern | FERN | -
-Sea_Grass|SEAGRASS| -
-Bamboo | BAMBOO, BAMBOO_SAPLING, BAMBOO_PLANTABLE_ON (Age, Leaves) | - 
+Sweet Berry Bush| SWEERT_BERRY_BUSH | - 
+Cave Vine | CAVE_VINES, CAVE_VINES_PLANT | -
+Weeping Vines | WEEPING_VINES | -
+Twisting Vines | TWISITING_VINES | -
+Small Dripleaf | SMALL_DRIPLEAF | -
+Big Dripleaf | BIG_DRIPLEAF | -
+Kelp | KELP, KELP_POLANT | -
+Glow Lichen | GLOW_LICHEN | -
+Sea Pickle | SEA_PICKLE | -
+Bamboo | BAMBOO, BAMBOO_SAPLING, BAMBOO_PLANTABLE_ON | - 
