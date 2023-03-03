@@ -5,6 +5,6 @@
 - [Configuration](https://github.com/YorickBM/TwerkingCrops/wiki/Configuration)
 
 ## Features
-- [Crops list](https://github.com/YorickBM/TwerkingCrops/wiki/Crops-List#cropsseeds)
-- [Sapling list](https://github.com/YorickBM/TwerkingCrops/wiki/Crops-List#saplings)
+- [Supported crops](https://github.com/YorickBM/TwerkingCrops/wiki/Crops-List#cropsseeds)
+- [Non-supported crops](https://github.com/YorickBM/TwerkingCrops/wiki/Crops-List#saplings)
 - [Language configuration](https://github.com/YorickBM/TwerkingCrops/wiki/Configuration#language-files)
